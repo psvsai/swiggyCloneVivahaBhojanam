@@ -1,0 +1,114 @@
+.header_con{
+    background-color: rgb(163, 77, 77);
+    width: auto;
+    height: 12rem;
+}
+
+
+.header_insideCon{
+    display: flex; 
+    justify-content: space-between;
+}
+
+.img_con{
+    margin: 0.5rem 0.2rem 1rem 1rem;
+    border: 0.5rem solid white;
+    border-radius: 2rem;
+}
+
+.img_con img{
+    /* width: 2rem; */
+    margin: 0.3rem;
+    border-radius: 2rem;
+}
+
+.list_con{ 
+    color: beige;
+}
+
+.list_con ul{
+    font-size: large;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.list_con ul li{
+    margin: 0.8rem;
+    list-style-type: none;
+    /* justify-content: space-between; */
+    cursor: pointer;
+}
+
+.list_con select optgroup{
+    margin: 1rem;
+}
+
+.header_insideCon button{
+    font-size: medium;
+    margin-top: 3rem; 
+    margin-left: 1rem;
+    margin-right: 1.2rem;
+    padding: 1px;
+    height: 3rem;
+    background-color: black;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+.header_insideCon button:hover{
+    border: 1px solid white;
+    background-color: white;
+    color: green;
+}
+
+.cardlist_con{
+    /* background-color: rgb(236, 226, 226); */
+    color: black;
+    /* display: flex; */
+    /* flex-wrap: wrap; */
+    width: auto;
+}
+
+.buttonandInputs{
+    align-items: normal;
+    /* margin-left: 40rem; */
+    width: auto;
+}
+
+.buttonandInputs button{
+    margin: 1rem;
+    background-color: rgb(231, 136, 136);
+    padding: 4px;
+    color: rgb(243, 248, 248);
+}
+
+.reslist_conTwo{
+    display: flex;
+}
+
+.rescardlist_cont{
+    margin: 1rem 0 0 3.5rem;
+    color: black;
+    border: 2px solid rgb(230, 221, 221);
+    border-radius: 1rem;
+}
+
+.rescardlist_cont img{
+    width: 15rem;
+    height: 15rem;
+    border-radius: 1rem;
+}
+
+
+.reslist_con{
+    background-color: rgb(238, 166, 166);
+    display: flex;
+}
+
+.reslistacard_con{
+    /* justify-content: space-between; */
+    margin: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+} 

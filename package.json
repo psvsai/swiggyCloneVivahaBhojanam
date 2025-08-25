@@ -1,0 +1,27 @@
+{
+  "name": "swiggyclone",
+  "version": "1.0.0",
+  "description": "cloning swiggy app , guided by namaste react",
+  "scripts": {
+    "start": "parcel index.html",
+    "build":"parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psvsai/swiggyCloneVivahaBhojanam.git"
+  },
+  "author": "psvsai",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/psvsai/swiggyCloneVivahaBhojanam/issues"
+  },
+  "homepage": "https://github.com/psvsai/swiggyCloneVivahaBhojanam#readme",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
