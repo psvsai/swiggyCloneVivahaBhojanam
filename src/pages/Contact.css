@@ -1,0 +1,105 @@
+/*  Contact Page  */
+
+.contact_con {
+  margin: 2rem;
+  padding: 2rem;
+  background-color: rgb(228, 247, 252);
+  border-radius: 1.5rem;
+}
+
+.contact_title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: rgb(57, 105, 117);
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.contact_wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.contact_card {
+  background: white;
+  padding: 1.5rem;
+  width: 18rem;
+  border-radius: 1rem;
+  border-left: 6px solid rgb(57, 105, 117);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.contact_card h2 {
+  margin-bottom: 0.7rem;
+  color: rgb(57, 105, 117);
+}
+
+.contact_card p {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Contact Form */
+
+.contact_form {
+  background: white;
+  padding: 2rem;
+  width: 22rem;
+  border-radius: 1rem;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.contact_form h2 {
+  color: rgb(57, 105, 117);
+  margin-bottom: 1rem;
+}
+
+.contact_form input,
+.contact_form textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.contact_form textarea {
+  resize: none;
+  height: 6rem;
+}
+
+.contact_form button {
+  width: 100%;
+  padding: 0.7rem;
+  font-size: 1.1rem;
+  background-color: rgb(18, 19, 19);
+  color: white;
+  border-radius: 0.6rem;
+  cursor: pointer;
+}
+
+.contact_form button:hover {
+  background-color: white;
+  color: green;
+  border: 1px solid green;
+}
+
+/* Mobile Responsive   */
+@media (max-width: 767px) {
+  .contact_con {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .contact_title {
+    font-size: 2rem;
+  }
+
+  .contact_form,
+  .contact_card {
+    width: 100%;
+  }
+}

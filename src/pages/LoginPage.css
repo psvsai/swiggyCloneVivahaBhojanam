@@ -1,0 +1,113 @@
+/*  Login Page  */
+
+.loginpage_con {
+  min-height: 100vh;
+  background-image: linear-gradient(
+    180deg,
+    rgb(57, 105, 117),
+    rgb(228, 247, 252)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Main Card */
+.loginpage_con2 {
+  background: white;
+  width: 70%;
+  max-width: 900px;
+  padding: 3rem;
+  border-radius: 2rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Content Wrapper */
+.loginpage_con3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+/* Image */
+.loginpage_con3 img {
+  width: 45%;
+  max-width: 350px;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/*  Form  */
+
+.form_con {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+.form_con label {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.username_con,
+.password_con {
+  padding: 0.7rem 0.9rem;
+  margin-top: 0.4rem;
+  border-radius: 0.6rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.username_con:focus,
+.password_con:focus {
+  outline: none;
+  border-color: rgb(57, 105, 117);
+  box-shadow: 0 0 0 2px rgba(57, 105, 117, 0.25);
+}
+
+/* Login Button */
+.login_con {
+  margin-top: 1.5rem;
+  padding: 0.7rem;
+  font-size: 1.1rem;
+  background-color: rgb(18, 19, 19);
+  color: white;
+  border: none;
+  border-radius: 0.7rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login_con:hover {
+  background-color: white;
+  color: green;
+  border: 1px solid green;
+}
+
+/*  Mobile */
+
+@media (max-width: 768px) {
+  .loginpage_con2 {
+    width: 100%;
+    padding: 2rem 1.5rem;
+  }
+
+  .loginpage_con3 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .loginpage_con3 img {
+    width: 80%;
+    margin-bottom: 1.5rem;
+  }
+
+  .form_con {
+    width: 100%;
+  }
+}

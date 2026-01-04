@@ -1,0 +1,77 @@
+/*  About Page */
+
+.about_con {
+  margin: 2rem;
+  padding: 2rem;
+  background-color: rgb(228, 247, 252);
+  border-radius: 1.5rem;
+}
+
+.about_title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: rgb(57, 105, 117);
+}
+
+.about_card {
+  background: white;
+  padding: 1.5rem 2rem;
+  margin: 1.5rem 0;
+  border-radius: 1rem;
+  border-left: 6px solid rgb(57, 105, 117);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.about_card h2 {
+  color: rgb(57, 105, 117);
+  margin-bottom: 0.8rem;
+}
+
+.about_card p,
+.about_card li {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+.about_card ul {
+  padding-left: 1.2rem;
+}
+
+.about_card ul li {
+  margin: 0.5rem 0;
+}
+
+.about_highlight {
+  margin: 2rem 0;
+  padding: 2rem;
+  background-image: linear-gradient(
+    180deg,
+    rgb(57, 105, 117),
+    rgb(157, 206, 214)
+  );
+  color: white;
+  border-radius: 1.2rem;
+}
+
+.about_highlight h2 {
+  margin-bottom: 1rem;
+}
+
+/* ---------- Mobile Responsive ---------- */
+@media (max-width: 767px) {
+  .about_con {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .about_title {
+    font-size: 2rem;
+  }
+
+  .about_card {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,452 @@
+.header_con{
+    /* background-color:  rgb(57, 105, 117); */
+    background-image: linear-gradient(180deg ,rgb(57, 105, 117 ), rgb(228, 247, 252));
+    width: auto;
+    height: 9rem;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+
+.header_insideCon{
+    display: flex; 
+    justify-content: space-between;
+}
+
+.img_con{
+    margin: 0.5rem 0.2rem 1.5rem 1rem;
+    border: 0.5rem solid white;
+    border-radius: 2rem;
+}
+
+.img_con img{
+    /* width: 2rem; */
+    margin: 0.4rem 0.3rem ;
+    border-radius: 2rem;
+    cursor:pointer;
+}
+
+.list_con{ 
+    color: beige;
+}
+
+.list_con ul{
+    font-size: larger;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.list_con ul li{
+ 
+    margin: 0.8rem;
+    list-style-type: none;
+    /* justify-content: space-between; */
+    cursor: pointer;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: x-large;
+}
+
+.list_con a {
+  text-decoration: none;  /* removes underline */
+  color: rgb(26, 26, 25);            /* match your header theme */
+}
+
+.list_con a:hover {
+  color: white;            /* optional hover effect */
+}
+
+
+.list_con select optgroup{
+    margin: 1rem;
+}
+
+.header_insideCon button{
+    font-size: medium;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 3rem; 
+    margin-left: 1rem;
+    margin-right: 1.2rem;
+    padding: 1px;
+    height: 3rem;
+    background-color: rgb(18, 19, 19);
+    color: white;
+    border-radius: 0.5rem;
+    cursor:pointer;
+}
+
+.header_insideCon button:hover{
+    border: 1px solid white;
+    background-color: white;
+    color: green;
+}
+
+.cardlist_con{
+    color: black;
+    width: auto;
+    /* width: 220px; */
+    /* height: 300px; */
+    overflow: hidden; /* crop extra content */
+    cursor: pointer;
+}
+
+
+.cardlist_con p{
+  white-space: nowrap;       /* prevent wrapping */
+  overflow: hidden;          /* hide overflow */
+  text-overflow: ellipsis;   /* add "..." at the end */
+  max-width: 200px;          /* adjust per design */
+}
+
+
+.buttonandInputs{
+    align-items: normal;
+    /* margin-left: 40rem; */
+    width: auto;
+}
+
+.buttonandInputs button{
+    margin: 1rem;
+    background-color: rgb(67, 69, 70);
+    color: rgb(245, 239, 239);
+    padding: 4px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 0.7rem;
+}
+
+.buttonandInputs button:hover{
+    background-color:  rgb(192, 231, 225);
+    color:black;
+}
+
+.reslist_conTwo{
+    display: flex;
+}
+
+.rescardlist_cont{
+    margin: 1rem 0 0 3.5rem;
+    color: black;
+    border: 2px solid rgb(230, 221, 221);
+    border-radius: 1rem;
+}
+
+
+.rescardlist_cont:hover{
+    border: 2px solid black;
+    /* color: black; */
+}
+
+.rescardlist_cont img{
+    width: 15rem;
+    height: 15rem;
+    border-radius: 1rem;
+}
+
+.rescardlist_cont p{
+    margin: 0.8rem 0 0 1rem;
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: large;
+}
+
+
+.reslist_con{
+    background-color: rgb(157, 206, 214);
+    display: flex;
+    border-radius: 1rem;
+}
+
+.reslistacard_con{
+    /* justify-content: space-between; */
+    margin: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+} 
+
+/* Footer */
+
+/* ================= Footer ================= */
+
+.footer_con {
+  margin-top: 2rem;
+  background-image: linear-gradient(
+    180deg,
+    rgb(57, 105, 117),
+    rgb(15, 40, 46)
+  );
+  color: white;
+  padding: 3rem 2rem 1rem;
+  border-radius: 1.5rem 1.5rem 0 0;
+}
+
+.footer_con2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+/* ---------- Footer Sections ---------- */
+
+.footer_section {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer_logo {
+  width: 10rem;
+  border: 4px solid white;
+  border-radius: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer_section h3 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid white;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+.footer_section p {
+  line-height: 1.7;
+  color: #e5f7fa;
+}
+
+/* ---------- Links ---------- */
+
+.footer_links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer_links li {
+  margin: 0.6rem 0;
+}
+
+.footer_links a {
+  text-decoration: none;
+  color: #e5f7fa;
+  font-size: 1.05rem;
+}
+
+.footer_links a:hover {
+  color: #fff;
+  padding-left: 5px;
+  transition: 0.3s;
+}
+
+/* ---------- Social Media ---------- */
+
+.footer_social {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.6rem;
+}
+
+.footer_social a {
+  background-color: white;
+  color: rgb(57, 105, 117);
+  padding: 0.6rem;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.footer_social a:hover {
+  background-color: rgb(192, 231, 225);
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+/* ---------- Bottom ---------- */
+
+.footer_bottom {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  font-size: 0.95rem;
+}
+
+
+
+/* .truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+} */
+
+
+.shimmer_con{
+    margin: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+.shimmer_button{
+    margin: 1rem;
+    width: 10rem;
+    height: 1.5rem;
+    background-color:#f0f0f0;
+    padding: 4px;  
+    border-radius: 0.8rem;  
+}
+
+.shimmer_card{
+    margin: 2rem;
+    width: 15rem;
+    height: 20rem;
+    background-color: #f0f0f0;
+    border-radius: 1rem;
+}
+
+
+/* moblie */
+
+/* 📱 Mobile Devices (max-width: 767px) */
+@media (max-width: 767px) {
+    .header_con {
+        height: auto;
+        padding: 1rem;
+        border-radius: 0;
+    }
+
+    .header_insideCon {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .img_con {
+        margin: 0.5rem auto;
+        border-width: 0.3rem;
+    }
+
+    .img_con img {
+        width: 4rem;
+        height: 4rem;
+    }
+
+    .list_con ul {
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+
+    .list_con ul li {
+        margin: 0.5rem 0;
+        font-size: large;
+    }
+
+    .header_insideCon button {
+        margin: 1rem 0;
+        width: 80%;
+    }
+
+    .reslist_conTwo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .rescardlist_cont {
+        margin: 1rem 0;
+        width: 90%;
+        text-align: center;
+    }
+
+    .rescardlist_cont img {
+        width: 90%;
+        height: auto;
+    }
+
+    .buttonandInputs {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .buttonandInputs button {
+        width: 80%;
+        margin: 0.5rem 0;
+    }
+
+ /* ---------- Mobile ---------- */
+
+@media (max-width: 767px) {
+  .footer_con {
+    padding: 2rem 1rem;
+    border-radius: 0;
+  }
+
+  .footer_con2 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer_social {
+    justify-content: center;
+  }
+}
+
+}
+
+/* 💻 Tablet Devices (min-width: 768px) and (max-width: 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .header_insideCon {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .img_con img {
+        width: 5rem;
+        height: 5rem;
+    }
+
+    .list_con ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .list_con ul li {
+        margin: 0.6rem 1rem;
+        font-size: large;
+    }
+
+    .reslist_conTwo {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .rescardlist_cont {
+        margin: 1rem;
+        width: 45%;
+    }
+
+    .rescardlist_cont img {
+        width: 100%;
+        height: auto;
+    }
+
+    .buttonandInputs {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .buttonandInputs button {
+        margin: 0.5rem;
+    }
+
+    .footer_con2 {
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .footerImg_con img {
+        width: 12rem;
+    }
+}
